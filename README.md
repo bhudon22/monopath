@@ -2,7 +2,7 @@
 
 A real-time A* pathfinding visualizer built with [MonoGame](https://monogame.net/) on Windows.
 
-![A* Pathfinder screenshot](https://i.imgur.com/placeholder.png)
+![A* Pathfinder screenshot](assets/screenshot.png)
 
 ## Features
 
