@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "App (MonoGame)",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/App/bin/Debug/net9.0-windows/App.exe",
+      "args": [],
+      "cwd": "${workspaceFolder}/App",
+      "stopAtEntry": false,
+      "console": "internalConsole",
+      "preLaunchTask": "build"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:\\\\Users\\\\hudober\\\\Source File\\\\monopath\" && dotnet build Monopath.sln /property:GenerateFullPaths=true /consoleloggerparameters:NoSummary 2>&1)",
+      "Bash(cd C:\\\\Users\\\\hudober\\\\Source File\\\\monopath:*)"
+    ]
+  }
+}
